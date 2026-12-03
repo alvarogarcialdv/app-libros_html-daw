@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi biblioteca | Libros recomendados</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="cabecera-contenido">
+            <div>
+                <p class="etiqueta">MI RINCÓN DE LECTURA</p>
+                <h1>Mi biblioteca</h1>
+                <p class="subtitulo">Cinco historias para descubrir nuevos mundos.</p>
+            </div>
+            <img src="img/libros.svg" alt="Ilustración de libros apilados junto a un libro abierto">
+        </div>
+    </header>
+
+    <main>
+        <section class="catalogo" aria-labelledby="titulo-catalogo">
+            <div class="catalogo-cabecera">
+                <div>
+                    <p class="etiqueta">SELECCIÓN DE LECTURAS</p>
+                    <h2 id="titulo-catalogo">Libros recomendados</h2>
+                </div>
+                <span class="contador">5 libros</span>
+            </div>
+
+            <div class="tabla-contenedor" tabindex="0" role="region" aria-label="Tabla de libros recomendados">
+                <table>
+                    <caption>Catálogo de títulos, autores y géneros literarios.</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Título</th>
+                            <th scope="col">Autor</th>
+                            <th scope="col">Género</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <th scope="row">El Hobbit</th>
+                            <td>J. R. R. Tolkien</td>
+                            <td><span class="genero">Fantasía</span></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <th scope="row">1984</th>
+                            <td>George Orwell</td>
+                            <td><span class="genero">Distopía</span></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <th scope="row">La sombra del viento</th>
+                            <td>Carlos Ruiz Zafón</td>
+                            <td><span class="genero">Misterio</span></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <th scope="row">El principito</th>
+                            <td>Antoine de Saint-Exupéry</td>
+                            <td><span class="genero">Fábula</span></td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <th scope="row">La vuelta al mundo en 80 días</th>
+                            <td>Julio Verne</td>
+                            <td><span class="genero">Aventuras</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mi biblioteca <span aria-hidden="true">·</span> Aplicación web estática de ejemplo</p>
+    </footer>
+</body>
+</html>
